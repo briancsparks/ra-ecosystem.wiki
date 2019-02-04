@@ -6,6 +6,9 @@ TODO:
 
 * Get RIP running in docker
  * Debianify it
+* Timberfiy sprocket
+* netlab-js
+ * Get it uploading logcats
 * ra
  * Test re in layer
  * ra runner
@@ -39,3 +42,6 @@ Looked at:
  * Its the greatest thing ever
  * Get your own AWS, and plesk for it
  * plesk-at-work
+* nodesource
+ * meh
+
