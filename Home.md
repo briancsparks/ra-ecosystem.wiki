@@ -1,7 +1,11 @@
 Welcome to the ra-ecosystem wiki!
 
+* Got checkinstall and deb-installing to work!!
+
 TODO:
 
+* Get RIP running in docker
+ * Debianify it
 * ra
  * Test re in layer
  * ra runner
@@ -31,4 +35,7 @@ Looked at:
  * collects elements by the minute
 * The browser-based viz tool?
 * gnuplot
-
+* plesk
+ * Its the greatest thing ever
+ * Get your own AWS, and plesk for it
+ * plesk-at-work
